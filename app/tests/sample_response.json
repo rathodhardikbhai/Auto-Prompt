@@ -1,0 +1,70 @@
+{
+  "request_id": "req-123",
+  "generated_at": 0,
+  "analysis": {
+    "failures": [
+      {
+        "type": "none",
+        "confidence": 0.6,
+        "details": {}
+      }
+    ],
+    "token_estimate": 123,
+    "safety": {
+      "passed": true,
+      "flags": [],
+      "notes": "Basic static check; replace with policy engine in production."
+    }
+  },
+  "primary_suggestion": {
+    "id": "uuid-primary",
+    "prompt": "\u2026",
+    "rationale": "\u2026",
+    "estimated_tokens": 200,
+    "risk_score": 0.2
+  },
+  "alternatives": [],
+  "ab_test": {
+    "experiment_id": "exp-\u2026",
+    "variants": [
+      {
+        "id": "\u2026",
+        "prompt": "\u2026"
+      }
+    ],
+    "success_metric": "accuracy",
+    "sample_size": 5000
+  },
+  "prediction": {
+    "expected_lift": 0.42,
+    "expected_latency_ms": 180,
+    "expected_cost_delta": -0.05
+  },
+  "roi": {
+    "daily_volume": 10000000,
+    "est_cost_savings_usd": 250.0,
+    "notes": "Replace with real cost/token + win-rate curves."
+  },
+  
+    "prompt": "Summarize the key findings of the research paper in simple language.",
+    "logs": [
+      {
+        "id": "log1",
+        "prompt": "Summarize the key findings of the research paper in simple language.",
+        "response": "The study investigates neural networks and their potential. It has many results but I'm not sure.",
+        "failure_type": "hallucination"
+      },
+      {
+        "id": "log2",
+        "prompt": "Summarize the key findings of the research paper in simple language.",
+        "response": "Due to too many tokens, the response was cut off abruptly...",
+        "failure_type": "token_overflow"
+      }
+    ],
+    "metadata": {
+      "user_id": "test_user_123",
+      "application": "summary_app"
+    }
+  
+  
+}
